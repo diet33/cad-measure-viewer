@@ -29,10 +29,17 @@ jobs:
         with:
           enablement: true
 
+      - name: Build static site
+        run: |
+          mkdir -p _site
+          cp index.html style.css app.js manifest.json icon.svg .nojekyll _site/
+          cp icon-180.png icon-192.png icon-512.png _site/ 2>/dev/null || true
+          cp -r loaders _site/
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment

@@ -25,7 +25,7 @@ if (-not $authOk) {
     }
 }
 
-$RepoName = "image-pdf-utils"
+$RepoName = "cad-measure-viewer"
 
 $remote = ""
 $ErrorActionPreference = "SilentlyContinue"

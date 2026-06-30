@@ -6,3 +6,6 @@ tests/assets/
 *.log
 .vscode/
 .idea/
+__pycache__/
+*.pyc
+server/__pycache__/
